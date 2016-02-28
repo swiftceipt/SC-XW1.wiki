@@ -1,11 +1,15 @@
-Sivan
+# Sivan
+* Getting registration working
+* Getting collapsable receipt list
+* Getting single receipt list
 
-Amy
-* working the branch `landing_pages`
-* working on style the forms
-* creating partials for future use
-    - header
-    - footer
-    - navbar
+# Amy
+* landing page similar as you can to http://swiftceipt.com/
 
-Eric
+# Eric
+* Reformatting dashboard to have giant buttons that go to a feature
+    * analyze
+    * receipts
+    * folders
+* link to just empty pages
+    * let us know if you need help with setting up a route
