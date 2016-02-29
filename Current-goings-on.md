@@ -1,6 +1,6 @@
 # Sivan
 * Getting registration working
-* Getting collapsable receipt list
+* Getting collapsible receipt list
 * Getting single receipt list
 
 # Amy
