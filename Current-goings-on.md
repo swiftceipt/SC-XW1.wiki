@@ -4,7 +4,7 @@
 
 # Amy
 * landing page similar as you can to http://swiftceipt.com/
-# NavBars
+* Nav bars for both logged in and not logged in
 
 # Eric
 * Page to see one receipt
