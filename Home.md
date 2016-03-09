@@ -1,3 +1,10 @@
-Welcome to the SC-XW1 wiki!
+# Sivan
+* Getting registration working
+* Getting collapsible receipt list
 
-We are keeping track of our future goals [here](https://github.com/swiftceipt/SC-XW1/wiki/Current-goings-on)
+# Amy
+* landing page similar as you can to http://swiftceipt.com/
+* Nav bars for both logged in and not logged in
+
+# Eric
+* Page to see one receipt
