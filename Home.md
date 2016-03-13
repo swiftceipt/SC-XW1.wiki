@@ -1,7 +1,7 @@
 # Current goings on
 
 ### Sivan
-* [ ] Getting registration working
+* [x] Getting registration working
 * [x] Getting collapsible receipt list
 
 ### Amy
