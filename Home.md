@@ -1,8 +1,8 @@
 # Current goings on
 
 ### Sivan
-* [ ] One receipt page hooked up to a route
 * [ ] Google Map on one receipt page
+* [x] One receipt page hooked up to a route
 * [x] Getting registration working
 * [x] Getting collapsible receipt list
 
