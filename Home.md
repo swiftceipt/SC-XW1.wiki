@@ -1,7 +1,7 @@
 # Current goings on
 
 ### Sivan
-* [ ] Google Map on one receipt page
+* [ ] Write up API endpoints for the folder feature
 * [x] One receipt page hooked up to a route
 * [x] Getting registration working
 * [x] Getting collapsible receipt list
@@ -12,4 +12,5 @@
 * [x] landing page similar as you can to http://swiftceipt.com/
 
 ### Eric
+* [ ] Google Map on one receipt page
 * [x] Page to see one receipt
