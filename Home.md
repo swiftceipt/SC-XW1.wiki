@@ -19,4 +19,4 @@
 
 * [Create a Folder](https://github.com/swiftceipt/SC-XW1/wiki/Create-a-Folder)
 * [Put receipt in a folder](https://github.com/swiftceipt/SC-XW1/wiki/Put-receipt-in-folder)
-* [Remove receipt from folder](https://github.com/swiftceipt/SC-XW1/wiki/Delete-receipt-from-folder)
+* [Remove receipt from folder](https://github.com/swiftceipt/SC-XW1/wiki/Remove-receipt-from-folder)
