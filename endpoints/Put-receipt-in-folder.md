@@ -19,3 +19,48 @@ Status - `200`
     "errors" : [ ]
 }
 ```
+
+Status - `400`
+
+```Javascript
+{
+	 "ackValue": "FAILURE",
+	 "errors": [
+	 	{
+			 "errorCode": "INVALID_AUTHTOKEN",
+			 "errorId": 12,
+			 "errorMessage": "Auth token is invalid."
+		}
+	 ]
+}
+```
+
+Status - `400`
+
+```Javascript
+{
+	 "ackValue": "FAILURE",
+	 "errors": [
+	 	{
+			 "errorCode": "ILLEGAL_ARGUMENTS",
+			 "errorId": 9,
+			 "errorMessage": "You do not own a folder with this name"
+		}
+	 ]
+}
+```
+
+Status - `400`
+
+```Javascript
+{
+	 "ackValue": "FAILURE",
+	 "errors": [
+	 	{
+			 "errorCode": "ILLEGAL_ARGUMENTS",
+			 "errorId": 9,
+			 "errorMessage": "You do not own a receipt with this ID"
+		}
+	 ]
+}
+```
