@@ -14,8 +14,7 @@ Status - `200`
 ```Javascript
 {
     "ackValue": "SUCCESS", 
-    "errors" : [ ], 
-    "message" : ""
+    "errors" : [ ]
 }
 ```
 
@@ -30,12 +29,7 @@ Status - `400`
 			 "errorId": 12,
 			 "errorMessage": "Auth token is invalid."
 		}
-	 ],
-	 "message": "",
-	 "parse_email": "",
-	 ".rst_name": "",
-	 "last_name": "",
-	 "email": ""
+	 ]
 }
 ```
 
@@ -50,11 +44,6 @@ Status - `400`
 			 "errorId": 7,
 			 "errorMessage": "This folder already exists"
 		}
-	 ],
-	 "message": "",
-	 "parse_email": "",
-	 ".rst_name": "",
-	 "last_name": "",
-	 "email": ""
+	 ]
 }
 ```
