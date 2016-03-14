@@ -14,3 +14,7 @@
 ### Eric
 * [ ] Google Map on one receipt page
 * [x] Page to see one receipt
+
+# Folder API
+
+* [Create a Folder](https://github.com/swiftceipt/SC-XW1/wiki/Create-a-Folder)
