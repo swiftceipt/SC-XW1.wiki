@@ -1,5 +1,3 @@
-# Create a new folder
-
 ### Request
 ```
 POST api/folders
