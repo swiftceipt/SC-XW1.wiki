@@ -1,7 +1,7 @@
 ### Request
 
 ```
-PATCH /folders/
+PATCH api/folders/
 ```
 | Param | Values | Description |
 | --- | --- | --- |
