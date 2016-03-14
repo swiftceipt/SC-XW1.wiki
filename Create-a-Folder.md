@@ -34,7 +34,7 @@ Status - `400`
 		}
 	 ],
 	 "message": "",
-	 “parse_email”: "",
+	 "parse_email": "",
 	 ".rst_name": "",
 	 "last_name": "",
 	 "email": ""
