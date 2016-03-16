@@ -1,11 +1,12 @@
 ### Request
 
 ```
-PATCH api/folders/
+POST api/folders/
 ```
 | Param | Values | Description |
 | --- | --- | --- |
 | `authToken` | String | The SWCT Login token provided from either `/signIn` or `/googleLogin` |
+| `action` | String | What action you are taking, in this case, it would have to be specified as `RENAME`
 |  `folderName` | String | Folder to be renamed |
 | `newFolderName` | String | Folder's new name |
 
