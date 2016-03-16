@@ -1,11 +1,12 @@
 ### Request
 
 ```
-DELETE api/folders/
+POST api/folders/
 ```
 | Param | Values | Description |
 | --- | --- | --- |
 | `authToken` | String | The SWCT Login token provided from either `/signIn` or `/googleLogin` |
+| `action` | String | What action you are taking, in this case, it would have to be specified as `DELETE`
 |  `folderName` | String | That is being deleted|
 
 ### Response
