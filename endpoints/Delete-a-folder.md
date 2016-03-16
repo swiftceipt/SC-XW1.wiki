@@ -6,7 +6,7 @@ DELETE api/folders/
 | Param | Values | Description |
 | --- | --- | --- |
 | `authToken` | String | The SWCT Login token provided from either `/signIn` or `/googleLogin` |
-|  `folderName` | String | Folder where receipt being removed from |
+|  `folderName` | String | That is being deleted|
 
 ### Response
 
