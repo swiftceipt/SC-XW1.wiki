@@ -1,8 +1,8 @@
 # Current goings on
 
 ### Sivan
-* [ ] Redirect to homepage after successful registration
-* [x] Write up API endpoints for the folder feature
+* [ ] Forget Password endpoint
+* [ ] Write up API endpoints for the folder feature to all work with `POST`
 * [x] One receipt page hooked up to a route
 * [x] Getting registration working
 * [x] Getting collapsible receipt list
@@ -13,6 +13,7 @@
 * [x] landing page similar as you can to http://swiftceipt.com/
 
 ### Eric
+* [ ] Proof of Concept of Drag-and-Drop
 * [ ] Google Map on one receipt page
 * [x] Page to see one receipt
 
