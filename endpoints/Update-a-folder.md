@@ -6,7 +6,7 @@ PATCH api/folders/
 | Param | Values | Description |
 | --- | --- | --- |
 | `authToken` | String | The SWCT Login token provided from either `/signIn` or `/googleLogin` |
-|  `folderName` | String | Folder where receipt is going |
+|  `folderName` | String | Folder to be renamed |
 | `newFolderName` | String | Folder's new name |
 
 ### Response
