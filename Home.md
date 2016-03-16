@@ -21,4 +21,4 @@
 * [Put receipt in a folder](https://github.com/swiftceipt/SC-XW1/wiki/Put-receipt-in-folder)
 * [Remove receipt from folder](https://github.com/swiftceipt/SC-XW1/wiki/Remove-receipt-from-folder)
 * [Delete a Folder](https://github.com/swiftceipt/SC-XW1/wiki/Delete-a-folder)
-* [Update a Folder Name](https://github.com/swiftceipt/SC-XW1/wiki/Update-a-folder.md)
+* [Update a Folder Name](https://github.com/swiftceipt/SC-XW1/wiki/Update-a-folder)
