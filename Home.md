@@ -1,7 +1,8 @@
 # Current goings on
 
 ### Sivan
-* [ ] Write up API endpoints for the folder feature
+* [ ] Redirect to homepage after successful registration
+* [x] Write up API endpoints for the folder feature
 * [x] One receipt page hooked up to a route
 * [x] Getting registration working
 * [x] Getting collapsible receipt list
