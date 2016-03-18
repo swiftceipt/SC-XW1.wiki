@@ -1,8 +1,8 @@
 # Current goings on
 
 ### Sivan
-* [ ] Forget Password endpoint
 * [ ] Write up API endpoints for the folder feature to all work with `POST`
+* [x] Forget Password endpoint
 * [x] One receipt page hooked up to a route
 * [x] Getting registration working
 * [x] Getting collapsible receipt list
