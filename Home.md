@@ -1,7 +1,9 @@
 # Current goings on
 
 ### Sivan
-* [ ] Write up API endpoints for the folder feature to all work with `POST`
+* [ ] Call folder endpoints to see if they work
+    - just implement on unstyled pages for now
+* [x] Write up API endpoints for the folder feature to all work with `POST`
     - must confirm with Kevin before this can be considered **done**
 * [x] Forget Password endpoint
 * [x] One receipt page hooked up to a route
