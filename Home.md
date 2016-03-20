@@ -1,8 +1,8 @@
 # Current goings on
 
 ### Sivan
-* [ ] Call folder endpoints to see if they work
-    - just implement on unstyled pages for now
+* [ ] Design folder view
+    - just implement on dummy data for now
 * [ ] Write up API endpoints for the folder feature to all work with `POST`
     - must confirm with Kevin before this can be considered **done**
     - all of the `GET` requests still have to be done
@@ -12,12 +12,13 @@
 * [x] Getting collapsible receipt list
 
 ### Amy
+* [ ] Refactor `graph` branch to specifications in [this pull request](https://github.com/swiftceipt/SC-XW1/pull/20)
 * [x] Getting receipt data from the API for the graphs
 * [x] Nav bars for both logged in and not logged in
 * [x] landing page similar as you can to http://swiftceipt.com/
 
 ### Eric
-* [ ] Proof of Concept of Drag-and-Drop
+* [ ] Tutorial on static webpage linked to in footer
 * [x] Google Map on one receipt page
 * [x] Page to see one receipt
 
