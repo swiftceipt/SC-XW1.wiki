@@ -12,13 +12,13 @@
 * [x] Getting collapsible receipt list
 
 ### Amy
-* [ ] Getting receipt data from the API for the graphs
+* [x] Getting receipt data from the API for the graphs
 * [x] Nav bars for both logged in and not logged in
 * [x] landing page similar as you can to http://swiftceipt.com/
 
 ### Eric
 * [ ] Proof of Concept of Drag-and-Drop
-* [ ] Google Map on one receipt page
+* [x] Google Map on one receipt page
 * [x] Page to see one receipt
 
 # Folder API
