@@ -1,9 +1,9 @@
 # Current goings on
 
 ### Sivan
-* [ ] Design folder view
-    - just implement on dummy data for now
-* [ ] Write up API endpoints for the folder feature to all work with `POST`
+* [ ] 2 column view for receipts
+    - just implement 
+* [x] Write up API endpoints for the folder feature to all work with `POST`
     - must confirm with Kevin before this can be considered **done**
     - all of the `GET` requests still have to be done
 * [x] Forget Password endpoint
