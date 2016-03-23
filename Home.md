@@ -18,7 +18,9 @@
 * [x] landing page similar as you can to http://swiftceipt.com/
 
 ### Eric
-* [ ] Tutorial on static webpage linked to in footer
+* [ ] Static webpages linked to in footer
+    - Can just lorem ipsum for now
+* [ ] Change Google API references to look for a file
 * [x] Google Map on one receipt page
 * [x] Page to see one receipt
 
