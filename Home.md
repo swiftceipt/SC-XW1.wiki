@@ -14,6 +14,8 @@
 ### Amy
 * [ ] Style the footer to have "How it works" and "Support"
 * [ ] Fix navbar issues
+    - single receipt view moved up
+    - need to unify `navbar` and `navbar-inside` to be one file that works dynamically depending on who is logged in (or not at all)
 * [ ] Add/Remove receipts from a folder
 * [x] Refactor `graph` branch to specifications in [this pull request](https://github.com/swiftceipt/SC-XW1/pull/20)
 * [x] Getting receipt data from the API for the graphs
