@@ -1,8 +1,7 @@
 # Current goings on
 
 ### Sivan
-* [ ] 2 column view for receipts
-    - just implement 
+* [x] 3 column view for receipts
 * [x] Write up API endpoints for the folder feature to all work with `POST`
     - must confirm with Kevin before this can be considered **done**
     - all of the `GET` requests still have to be done
