@@ -1,6 +1,7 @@
 # Current goings on
 
 ### Sivan
+* [ ] "Filter" by folder name
 * [x] 3 column view for receipts
 * [x] Write up API endpoints for the folder feature to all work with `POST`
     - must confirm with Kevin before this can be considered **done**
@@ -11,15 +12,19 @@
 * [x] Getting collapsible receipt list
 
 ### Amy
-* [ ] Refactor `graph` branch to specifications in [this pull request](https://github.com/swiftceipt/SC-XW1/pull/20)
+* [ ] Style the footer to have "How it works" and "Support"
+* [ ] Fix navbar issues
+* [ ] Add/Remove receipts from a folder
+* [x] Refactor `graph` branch to specifications in [this pull request](https://github.com/swiftceipt/SC-XW1/pull/20)
 * [x] Getting receipt data from the API for the graphs
 * [x] Nav bars for both logged in and not logged in
 * [x] landing page similar as you can to http://swiftceipt.com/
 
 ### Eric
+* [ ] Create/Delete/Edit Folder
 * [ ] Static webpages linked to in footer
     - Can just lorem ipsum for now
-* [ ] Change Google API references to look for a file
+* [x] Change Google API references to look for a file
 * [x] Google Map on one receipt page
 * [x] Page to see one receipt
 
