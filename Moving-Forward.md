@@ -1,5 +1,7 @@
 # Testing
 
+### Interaction
+
 We need to have an automated tested suite that preferably echoes the [Cucumber testing we did in 272](https://github.com/SivanMehta/67-272-Bread-Express-Phase-5/blob/master/features/level_5.feature). Maybe we can use [this npm module](https://www.npmjs.com/package/cucumber) to do so.
 
 We should be able to walk through the basic interactions of this app which include:
@@ -10,6 +12,10 @@ We should be able to walk through the basic interactions of this app which inclu
 - Do the CRUD operations on folders
 - Move around receipts into and out of folders
 - See some nifty graphs
+
+### Security 
+
+We also need to make sure everything is OK when interacting over https, perhaps we can use [this](http://www.sitepoint.com/how-to-use-ssltls-with-node-js/) tutorial to spur our movement towards security. Additionally, the [pem npm module](https://www.npmjs.com/package/pem) may help us in testing https locally.
 
 # Deployment
 
