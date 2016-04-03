@@ -25,4 +25,4 @@ This should probably contain:
 
 - a `.pem` file to properly secure the https functionality of the site
 - any API keys that we're using for Google Maps, Plot.ly, etc...
-- the SC endpoint so Kevin can easily move the site to points towards a production server
+- the SC endpoint so Kevin can easily move the backend server to point towards a production server
