@@ -16,7 +16,7 @@
 
 ### Amy
 * [ ] Add/Remove receipts from a folder
-    - Need to resolve issue with endpoint inconsistency
+    - Put a trash can somewhere where they can drop receipt
 * [x] Style the footer to have "How it works" and "Support"
 * [x] Fix navbar issues
     - single receipt view moved up
