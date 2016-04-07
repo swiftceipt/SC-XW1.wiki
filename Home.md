@@ -2,8 +2,8 @@
 
 ### Sivan
 * [ ] Highlight the selected folder in sidebar
-* [ ] HTML preview of original receipt
 * [ ] Set up dependency of a `config` folder
+* [x] HTML preview of original receipt
 * [x] "Filter" by folder name
 * [x] 3 column view for receipts
 * [x] Write up API endpoints for the folder feature to all work with `POST`
