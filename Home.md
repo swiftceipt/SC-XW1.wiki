@@ -13,6 +13,7 @@
 * [x] One receipt page hooked up to a route
 * [x] Getting registration working
 * [x] Getting collapsible receipt list
+* [x] Login securely with SC API
 
 ### Amy
 * [ ] Drag and Drop Scroll Issue
