@@ -15,7 +15,8 @@
 * [x] Getting collapsible receipt list
 
 ### Amy
-* [ ] Add/Remove receipts from a folder
+* [ ] Drag and Drop Scroll Issue
+* [x] Add/Remove receipts from a folder
     - Put a trash can somewhere where they can drop receipt
 * [x] Style the footer to have "How it works" and "Support"
 * [x] Fix navbar issues
@@ -27,7 +28,8 @@
 * [x] landing page similar as you can to http://swiftceipt.com/
 
 ### Eric
-* [ ] Create/Delete/Edit Folder interaction
+* [ ] Update Folder
+* [X] Create/Delete Folder interaction
 * [x] Static webpages linked to in footer
     - Can just lorem ipsum for now
 * [x] Change Google API references to look for a file
