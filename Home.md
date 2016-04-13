@@ -3,6 +3,7 @@
 ### Sivan
 * [ ] Highlight the selected folder in sidebar
 * [ ] Set up dependency of a `config` folder
+* [ ] Set up placeholder for tutorial for fresh users (just when no receipt data is available)
 * [x] HTML preview of original receipt
 * [x] "Filter" by folder name
 * [x] 3 column view for receipts
@@ -16,7 +17,7 @@
 * [x] Login securely with SC API
 
 ### Amy
-* [ ] Drag and Drop Scroll Issue
+* [ ] General UI improvements
 * [x] Add/Remove receipts from a folder
     - Put a trash can somewhere where they can drop receipt
 * [x] Style the footer to have "How it works" and "Support"
@@ -29,7 +30,10 @@
 * [x] landing page similar as you can to http://swiftceipt.com/
 
 ### Eric
-* [ ] Update Folder
+* [ ] Testing
+    * User Testing
+    * Automated Testing
+* [x] Update Folder
 * [X] Create/Delete Folder interaction
 * [x] Static webpages linked to in footer
     - Can just lorem ipsum for now
