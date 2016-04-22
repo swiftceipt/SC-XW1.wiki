@@ -1,7 +1,7 @@
 # Current goings on
 
 ### Sivan
-* [ ] Set up placeholder for tutorial for fresh users (just when no receipt data is available)
+* [ ] CRUD folder tests
 * [x] Highlight the selected folder in sidebar
 * [x] Set up dependency of a `config` folder
 * [x] HTML preview of original receipt
@@ -17,6 +17,7 @@
 * [x] Login securely with SC API
 
 ### Amy
+* [ ] Drag / Drop tests and Design placement tests
 * [x] General UI improvements
 * [x] Add/Remove receipts from a folder
     - Put a trash can somewhere where they can drop receipt
@@ -30,9 +31,8 @@
 * [x] landing page similar as you can to http://swiftceipt.com/
 
 ### Eric
-* [x] Testing
-    * User Testing
-    * Automated Testing
+* [ ] Final Report Start
+* [x] User Testing
 * [x] Update Folder
 * [X] Create/Delete Folder interaction
 * [x] Static webpages linked to in footer
