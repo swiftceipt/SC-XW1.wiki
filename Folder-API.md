@@ -1,0 +1,7 @@
+* [Create a Folder](https://github.com/swiftceipt/SC-XW1/wiki/Create-a-Folder)
+* [Put receipt in a folder](https://github.com/swiftceipt/SC-XW1/wiki/Put-receipt-in-folder)
+* [Remove receipt from folder](https://github.com/swiftceipt/SC-XW1/wiki/Remove-receipt-from-folder)
+* [Delete a Folder](https://github.com/swiftceipt/SC-XW1/wiki/Delete-a-folder)
+* [Update a Folder Name](https://github.com/swiftceipt/SC-XW1/wiki/Update-a-folder)
+* [See one Folder](https://github.com/swiftceipt/SC-XW1/wiki/Get-folder-by-id)
+* [See all Folders](https://github.com/swiftceipt/SC-XW1/wiki/See-all-Folders)
